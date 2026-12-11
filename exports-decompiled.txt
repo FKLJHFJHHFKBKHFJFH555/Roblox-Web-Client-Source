@@ -1,0 +1,66 @@
+export function wasm_call_ctors() // func387
+export function trap() // func389
+export function rbx_fs_preload_asset(a:{ a:int, b:int }, b:int, c:int):int // func433
+export function rbx_fs_load_index(a:int, b:int):int // func434
+export function rbx_fs_set_base_url(a:int) // func436
+export function rbx_fs_add_file(a:byte_ptr, b:int, c:byte_ptr):int // func438
+export function rbx_fs_register_asset(a:int, b:int):int // func439
+export function rbxJspiJsAllocatorLeave() // func441
+export function rbxJspiJsAllocatorEnter() // func442
+export function web_client_revoke_telemetry_storage() // func547
+export function main_argc_argv(a:int, b:int):int // func680
+export function main_loop_iteration() // func707
+export function getTypeName(a:int_ptr):int // func718
+export function embind_initialize_bindings() // func719
+export function linking_on_prompt_result(a:int, b:int) // func788
+export function web_client_record_browser_event(a:int) // func820
+export function webview_on_close(a:int, b:int) // func855
+export function webview_on_message() // func867
+export function update_virtual_keyboard_bounds(a:float, b:float, c:float, d:float) // func911
+export function on_return_pressed() // func915
+export function on_virtual_text_changed(a:int, b:int, c:int) // func918
+export function get_stack_ptr():int // func1015
+export function set_stack_ptr(a:int) // func1016
+export function get_stack_base():int // func1017
+export function get_stack_end():int // func1018
+export function set_stack_limits(a:int, b:int) // func1019
+export function fiber_entry(a:int, b:int, c:int) // func1020
+export function wasmCrashCallback(a:int, b:int, c:int) // func1159
+export function crash_reporter_prepare_js_report():int // func1184
+export function FMOD_JS_MixerFastpathFunction(a:int) // func116073
+export function FMOD_JS_MixerSlowpathFunction() // func116074
+export function FMOD_JS_MixFunction(a:int) // func116075
+export function emwgpuCreatePipelineLayout(a:{ a:long, b:byte }):int // func136576
+export function emwgpuOnCompilationInfoCompleted(a:double, b:int_ptr, c:int_ptr) // func136588
+export function emwgpuOnDeviceLostCompleted(a:double, b:int, c:int) // func136591
+export function emwgpuCreateDevice(a:long_ptr, b:int):int // func136592
+export function emwgpuOnRequestAdapterCompleted(a:double, b:int, c:int_ptr, d:int) // func136598
+export function emwgpuOnUncapturedError(a:int_ptr, b:int, c:int) // func136599
+export function emwgpuOnPopErrorScopeCompleted(a:double, b:int, c:int, d:int) // func136600
+export function wgpuDeviceAddRef(a:int) // func136605
+export function emwgpuOnCreateRenderPipelineCompleted(a:double, b:int, c:int_ptr, d:int) // func136608
+export function emwgpuOnMapAsyncCompleted(a:double, b:int, c:int) // func136610
+export function emwgpuCreateAdapter(a:long_ptr):int // func136612
+export function emwgpuCreateShaderModule(a:long_ptr):int // func136613
+export function emwgpuOnRequestDeviceCompleted(a:double, b:int, c:int, d:int_ptr) // func136614
+export function emwgpuOnWorkDoneCompleted(a:double, b:int) // func136618
+export function emwgpuImportBuffer(a:long_ptr):int // func136620
+export function emwgpuCreateQueue(a:long_ptr):int // func136622
+export function emscripten_tls_init():int // func155425
+export function set_thread_state(a:int, b:int, c:int, d:int) // func155480
+export function emscripten_thread_crashed() // func155483
+export function htons(a:int):int // func155550
+export function emscripten_run_js_on_main_thread_done(a:int, b:double_ptr, c:double) // func155636
+export function emscripten_run_js_on_main_thread(a:int, b:int, c:int, d:int, e:int):double // func155637
+export function emscripten_thread_free_data(a:int_ptr) // func155665
+export function emscripten_thread_exit(a:int) // func155666
+export function pthread_self():int // func155688
+export function emscripten_check_mailbox() // func155778
+export function malloc(a:int):int // func155805
+export function free(a:int_ptr) // func155807
+export function realloc(a:int, b:int):int // func155809
+export function memalign(a:int, b:int):int // func155810
+export function emscripten_stack_set_limits(a:int, b:int) // func155832
+export function emscripten_thread_init(a:int, b:int, c:int, d:int, e:int, f:int) // func156901
+export function emscripten_stack_alloc(a:int):int // func156902
+export function emscripten_run_callback_on_thread(a:int, b:int, c:int, d:int, e:int, f:int) // func156903
